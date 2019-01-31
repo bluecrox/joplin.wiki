@@ -1,1 +1,3 @@
-当一个文件夹数量太多时，桌面版同步失败
+[The desktop joplin] synchronize failed when there are too many note in one directory.
+
+[The desktop joplin] the "code" doesn't work for multiple lines.
