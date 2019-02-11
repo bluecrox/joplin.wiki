@@ -2,6 +2,6 @@
 
 [The desktop joplin] the "code" of the editor doesn't work for multiple lines.
 
-[The ios joplin]img 图片不显示
+[The ios joplin]<img> doesn't show image.
 
 [The ios joplin]Navigation bar, the sandwich icon should not exists with the back icon;
