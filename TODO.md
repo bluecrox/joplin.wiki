@@ -5,3 +5,5 @@
 [The ios joplin] \<img\> doesn't show image.
 
 [The ios joplin]Navigation bar, the sandwich icon should not exists with the back icon;
+
+[The desktop joplin] It should not show tip "No notes in here" of the Conflicts. And if there are no conflicts the "Conflicts" should not be visible.
